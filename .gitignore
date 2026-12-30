@@ -1,0 +1,25 @@
+# 大文件：按需用 Git LFS 管理（见 firmware/MANIFEST.md）
+*.img
+*.bin
+!images/boot_adb2.img
+!images/boot_full.bin
+!images/recovery.bin
+
+# 个人密钥与私密数据 —— 绝对不要提交
+adbkey
+adbkey.pub
+*.pem
+*.key
+*.bak
+
+# SP Flash Tool 产物
+SP_FT_Dump_*/
+*.log
+*.pid
+
+# 临时文件
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+.DS_Store
